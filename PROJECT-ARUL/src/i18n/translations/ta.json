@@ -1,0 +1,42 @@
+{
+  "common": {
+    "save": "சேமி",
+    "cancel": "ரத்து",
+    "delete": "நீக்கு",
+    "edit": "திருத்து",
+    "loading": "பதிவேற்றப்படுகிறது...",
+    "success": "வெற்றி",
+    "error": "பிழை",
+    "search": "தேடுக..."
+  },
+  "navigation": {
+    "dashboard": "முகப்பு",
+    "history": "வரலாறு",
+    "settings": "அமைப்புகள்",
+    "add_record": "புதிய பதிவு"
+  },
+  "dashboard": {
+    "welcome": "மீண்டும் வருக",
+    "herd_stats": "மந்தை புள்ளிவிவரங்கள்",
+    "total_cows": "மொத்த மாடுகள்",
+    "pending_checks": "நிலுவையில் உள்ள சோதனைகள்",
+    "health_score": "ஆரோக்கிய நிலை"
+  },
+  "forms": {
+    "cow_name": "மாட்டின் பெயர்",
+    "tag_number": "அடையாள எண் (Tag)",
+    "breed": "இனம்",
+    "owner_name": "உரிமையாளர் பெயர்",
+    "phone": "தொலைபேசி எண்",
+    "date": "தேதி",
+    "status": "நிலை",
+    "notes": "குறிப்புகள்",
+    "validation_required": "இந்த புலம் கட்டாயமானது"
+  },
+  "settings": {
+    "language": "மொழி",
+    "dark_mode": "இருண்ட பயன்முறை",
+    "backup": "காப்புப்பிரதி",
+    "about": "பயன்பாட்டைப் பற்றி"
+  }
+}

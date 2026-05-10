@@ -1,0 +1,42 @@
+{
+  "common": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "loading": "Loading...",
+    "success": "Success",
+    "error": "Error",
+    "search": "Search..."
+  },
+  "navigation": {
+    "dashboard": "Dashboard",
+    "history": "History",
+    "settings": "Settings",
+    "add_record": "Add Record"
+  },
+  "dashboard": {
+    "welcome": "Welcome back",
+    "herd_stats": "Herd Stats",
+    "total_cows": "Total Cows",
+    "pending_checks": "Pending Checks",
+    "health_score": "Health Score"
+  },
+  "forms": {
+    "cow_name": "Cow Name",
+    "tag_number": "Tag Number",
+    "breed": "Breed",
+    "owner_name": "Owner Name",
+    "phone": "Phone Number",
+    "date": "Date",
+    "status": "Status",
+    "notes": "Notes",
+    "validation_required": "This field is required"
+  },
+  "settings": {
+    "language": "Language",
+    "dark_mode": "Dark Mode",
+    "backup": "Backup & Restore",
+    "about": "About App"
+  }
+}
